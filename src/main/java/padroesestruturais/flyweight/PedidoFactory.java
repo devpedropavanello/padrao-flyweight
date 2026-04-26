@@ -1,4 +1,4 @@
-package padroesestruturais.flyweigth;
+package padroesestruturais.flyweight;
 
 import java.util.HashMap;
 import java.util.Map;

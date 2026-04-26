@@ -1,6 +1,11 @@
-﻿# padrao-flyweigth
+﻿# padrao-flyweight
 
-Implementacao isolada do padrao flyweigth extraida do projeto original Padroes-de-Projetos.
+Implementacao em Java do padrao Flyweight.
+
+## Estrutura
+
+- `src/main/java`: implementacao do padrao
+- `src/test/java`: testes automatizados
 
 ## Como executar os testes
 

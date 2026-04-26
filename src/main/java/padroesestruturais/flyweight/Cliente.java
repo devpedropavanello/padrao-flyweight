@@ -1,4 +1,4 @@
-package padroesestruturais.flyweigth;
+package padroesestruturais.flyweight;
 
 public class Cliente {
 

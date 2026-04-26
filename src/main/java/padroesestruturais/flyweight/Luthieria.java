@@ -1,4 +1,4 @@
-package padroesestruturais.flyweigth;
+package padroesestruturais.flyweight;
 
 import java.util.ArrayList;
 import java.util.List;
